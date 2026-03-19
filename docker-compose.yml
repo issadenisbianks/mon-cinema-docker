@@ -1,0 +1,9 @@
+services:
+  jellyfin:
+    image: jellyfin/jellyfin
+    container_name: mon-cinema-pro
+    ports:
+      - "8096:8096"
+    volumes:
+      - ./videos:/data/movies
+    restart: unless-stopped
